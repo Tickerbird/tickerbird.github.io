@@ -41,7 +41,7 @@
   <h1>Your stocks. <span class="grad">Right up there.</span></h1>
   <p class="lead">Watchlist, portfolio, news and alerts. One click away in the menu bar.</p>
   <div class="cta get">
-    <div class="cmd"><code tabindex="0">git clone https://github.com/Tickerbird/tickerbird.git &amp;&amp; cd tickerbird &amp;&amp; ./install.sh</code><button class="btn btn-primary btn-sm copy" type="button" aria-label="Copy install command">Copy</button></div>
+    <div class="cmd"><code tabindex="0">[ -d ~/tickerbird ] || git clone https://github.com/Tickerbird/tickerbird.git ~/tickerbird; cd ~/tickerbird &amp;&amp; git pull -q &amp;&amp; ./install.sh</code><button class="btn btn-primary btn-sm copy" type="button" aria-label="Copy install command">Copy</button></div>
     <a class="btn btn-ghost" href="https://github.com/Tickerbird/tickerbird">View on GitHub</a>
   </div>
   <p class="fine">Paste it into the Terminal app and press Return. Free and open source, macOS 14 or later. <a href="#install">How it works</a></p>
@@ -188,11 +188,11 @@
     <h2 class="rv">One line. <span class="grad">That’s it.</span></h2>
     <p class="sub rv d1">Open the Terminal app, paste this line and press Return.</p>
     <div class="price rv d2">
-      <div class="cmd"><code tabindex="0">git clone https://github.com/Tickerbird/tickerbird.git &amp;&amp; cd tickerbird &amp;&amp; ./install.sh</code><button class="btn btn-primary btn-sm copy" type="button" aria-label="Copy install command">Copy</button></div>
+      <div class="cmd"><code tabindex="0">[ -d ~/tickerbird ] || git clone https://github.com/Tickerbird/tickerbird.git ~/tickerbird; cd ~/tickerbird &amp;&amp; git pull -q &amp;&amp; ./install.sh</code><button class="btn btn-primary btn-sm copy" type="button" aria-label="Copy install command">Copy</button></div>
       <ul class="ticks">
         <li>Builds the app on your Mac, the first time takes a few minutes</li>
         <li>Needs macOS 14 or later and Apple’s free Command Line Tools</li>
-        <li>Update any time, your data stays</li>
+        <li>To update, paste the same line again. Your data stays</li>
       </ul>
       <p class="fine" style="margin-top:22px">Stuck, or want an AI to install it? <a href="https://github.com/Tickerbird/tickerbird#install">Read the full guide on GitHub</a></p>
     </div>
